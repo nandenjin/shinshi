@@ -53,7 +53,7 @@
   "dependencies": {
     "manifold-3d": "3.5.5",
     "three": "0.187.0",
-    "three-bvh-csg": "0.0.18",
+    "three-bvh-csg": "0.0.19",
     "three-mesh-bvh": "0.9.18",
     "vue": "3.5.46"
   }
