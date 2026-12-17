@@ -22,7 +22,7 @@
   "type": "module",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/three": "0.187.0",
     "@vitejs/plugin-vue": "6.1.1",
     "eslint": "10.16.0",
